@@ -17,12 +17,7 @@ pre: " <b> 1.12. </b> "
 
 | Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 | --- | --- | --- | --- | --- |
-| Thứ 2 (30/11) | **Dự kiến: tổng kết tháng 11**<br>• Rà soát thiết kế Figma và phạm vi tích hợp frontend/backend khách hàng và E-commerce.<br>• Tổng hợp lỗi còn lại, ghi chú xác minh API và nội dung bàn giao; cập nhật worklog theo tiến độ đã xác nhận. | 30/11/2026 |  | Figma; FE/BE project source; Git review |
-| Thứ 3 (01/12) |  | 01/12/2026 |  |  |
-| Thứ 4 (02/12) |  | 02/12/2026 |  |  |
-| Thứ 5 (03/12) |  | 03/12/2026 |  |  |
-| Thứ 6 (04/12) |  | 04/12/2026 |  |  |
-| Thứ 7 (05/12) |  | 05/12/2026 |  |  |
+| Thứ 2 (30/11) | **Dự kiến: tổng kết tháng 11**<br>• Rà soát thiết kế Figma và phạm vi tích hợp frontend/backend khách hàng và E-commerce.<br>• Tổng hợp lỗi còn lại, ghi chú xác minh API và nội dung bàn giao; cập nhật worklog theo tiến độ đã xác nhận. | 30/11/2026 | 30/11/2026 | Figma; FE/BE project source; Git review |
 
 ### Kết quả tuần 12:
 

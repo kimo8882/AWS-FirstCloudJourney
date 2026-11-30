@@ -17,12 +17,7 @@ pre: " <b> 1.12. </b> "
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| Mon (30/11) | **Planned: November consolidation**<br>• Review Figma deliverables and customer/e-commerce frontend/backend integration scope.<br>• Consolidate remaining defects, API verification notes and handoff items; update the worklog based on confirmed progress. | 30/11/2026 |  | Figma; FE/BE project source; Git review |
-| Tue (01/12) |  | 01/12/2026 |  |  |
-| Wed (02/12) |  | 02/12/2026 |  |  |
-| Thu (03/12) |  | 03/12/2026 |  |  |
-| Fri (04/12) |  | 04/12/2026 |  |  |
-| Sat (05/12) |  | 05/12/2026 |  |  |
+| Mon (30/11) | **Planned: November consolidation**<br>• Review Figma deliverables and customer/e-commerce frontend/backend integration scope.<br>• Consolidate remaining defects, API verification notes and handoff items; update the worklog based on confirmed progress. | 30/11/2026 | 30/11/2026 | Figma; FE/BE project source; Git review |
 
 ### Week 12 Achievements:
 
