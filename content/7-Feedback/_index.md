@@ -1,58 +1,52 @@
-    ---
-
+---
 title: "Sharing and Feedback"
 weight: 7
 chapter: false
 pre: " <b> 7. </b> "
-
 ---
 
 ### Overall Evaluation
 
 **1. Working Environment**  
-The working environment is very friendly and open. FCJ members are always willing to help whenever I encounter difficulties, even outside working hours. The workspace is tidy and comfortable, helping me focus better. However, I think it would be nice to have more social gatherings or team bonding activities to strengthen relationships.
+The atmosphere here is very friendly and relaxed. People in First Cloud Journey (FCJ) were always happy to help when I got stuck, sometimes even after hours, so I almost never had to struggle with a hard problem alone. The workspace is tidy and comfortable, which helped me focus. I think a few more social or team-bonding sessions would help interns from different teams get to know each other better.
 
 **2. Support from Mentor / Team Admin**  
-The mentor provides very detailed guidance, explains clearly when I don’t understand, and always encourages me to ask questions. The admin team supports administrative tasks, provides necessary documents, and creates favorable conditions for me to work effectively. I especially appreciate that the mentor allows me to try and solve problems myself instead of just giving the answer.
+My mentor explained things carefully, patiently went over them again when I did not get it, and always encouraged me to ask questions. What I appreciated most was being allowed to try and work things out myself first, then getting a hint about the direction instead of being handed the answer. The admin team took care of paperwork and materials and kept everything running smoothly, so I could just focus on learning.
 
-**3. Relevance of Work to Academic Major**  
-The tasks I was assigned align well with the knowledge I learned at university, while also introducing me to new areas I had never encountered before. This allowed me to both strengthen my foundational knowledge and gain practical skills.
+**3. Relevance of Work to My Major**  
+My work matched what I learned at university, such as programming, databases, and software architecture. On top of that, I got to work in new areas like cloud infrastructure, CI/CD, and generative AI on AWS. Building the Bite to Business project helped me connect theory to a system that actually runs.
 
 **4. Learning & Skill Development Opportunities**  
-During the internship, I learned many new skills such as using project management tools, teamwork skills, and professional communication in a corporate environment. The mentor also shared valuable real-world experiences that helped me better plan my career path.
+I got hands-on time with many AWS services, from networking and containers to serverless and Amazon Bedrock. As vice team lead, I also learned how to help the team lead divide work, track progress, and unblock teammates. Weekly reports, blog posts, and the workshop sharpened my planning and documentation skills. My mentor also shared real-world stories and career advice, which made it clearer which path I want to take.
 
 **5. Company Culture & Team Spirit**  
-The company culture is very positive: everyone respects each other, works seriously but still keeps things enjoyable. When there are urgent projects, everyone works together and supports one another regardless of their position. This made me feel like a real part of the team, even as an intern.
+The culture is very positive: people respect each other and take work seriously while still having fun. When deadlines got tight, everyone pitched in regardless of position. Joining AWS events and community activities made me feel part of a bigger cloud community, not just an intern working through a task list.
 
 **6. Internship Policies / Benefits**  
-The company provides an internship allowance and offers flexible working hours when needed.
+The program allowed flexible hours when needed, which helped me balance the internship with my studies. Access to learning materials, internal training, and AWS events is a big plus that not every place offers.
 
 ---
 
 ### Additional Questions
 
 - What did you find **most satisfying** during your internship?
-
-* Flexible schedule, the enthusiasm of the mentors.
+  - Watching our team's project grow from an idea into a website running for real on AWS, with enthusiastic mentors alongside us the whole way. Flexible hours also let me learn at my own pace.
 
 - What do you think the company **should improve** for future interns?
-
-- Increase the amount of study sessions, events, ect.
+  - Add more hands-on sessions and events, especially in the middle of the program when teams start working on their projects.
 
 - If recommending to a friend, would you **suggest they intern here**? Why or why not?
-
-- Yes, because currently AWS has global coverage, having the opportunity to intern here would be fortunate, as the job opportunities are higher.
+  - Yes. AWS is used all over the world, so learning through a real project with experienced mentors is a great foundation for anyone heading into cloud or software development. The skills and connections from the program also open up many job opportunities.
 
 ---
 
 ### Suggestions & Expectations
 
 - Do you have any suggestions to improve the internship experience?
-
-* No
+  - Short checkpoint sessions where mentors review each team's architecture early, before teams go too far in one direction.
 
 - Would you like to continue this program in the future?
-
-* Yes
+  - Yes, I would love to continue, perhaps through advanced programs or by coming back to support future interns.
 
 - Any other comments (free sharing):
+  - Thank you to the mentors and the FCJ team for a memorable internship. I learned not only about AWS but also how to work, how to learn, and how to grow in a professional environment.
